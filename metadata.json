@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hyper-LuX A\u0026O",
+  "description": "Suite avanzada de ciberseguridad, defensa en tiempo real, auditoría de permisos y optimización con acabados metálicos oro y plata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
